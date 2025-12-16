@@ -14,7 +14,7 @@ import {
   DialogContent,
   DialogActions,
 } from '@mui/material';
-import { Emergency as EmergencyIcon } from '@mui/icons-material';
+import { Report as EmergencyIcon } from '@mui/icons-material';
 import { useMutation, useQuery, useQueryClient } from 'react-query';
 import axios from 'axios';
 import { useAuth } from '../context/AuthContext';
@@ -180,6 +180,7 @@ export default function Emergency() {
     </Container>
   );
 }
+
 
 
 

@@ -14,7 +14,7 @@ import {
   Forum as ForumIcon,
   Work as WorkIcon,
   Book as BookIcon,
-  Emergency as EmergencyIcon,
+  Report as EmergencyIcon,
   Event as EventIcon,
 } from '@mui/icons-material';
 import { useAuth } from '../context/AuthContext';
@@ -113,6 +113,7 @@ export default function Home() {
     </Container>
   );
 }
+
 
 
 
